@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "proyeccion_coopefacsa",
+    "name": "PROYECCIONES-COOPEFACSA",
     "slug": "proyeccion_coopefacsa",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/logo2.png",
     "scheme": "proyeccioncoopefacsa",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -12,6 +12,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.coopefacsa.proyeccion",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +44,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "77aa6cca-4371-4cb9-a848-781993370e62"
+      }
     }
   }
 }
